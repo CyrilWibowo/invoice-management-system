@@ -1,0 +1,1 @@
+{"invoices":[{"invoiceId":"ca5d3b2351cfc9749fcf9","invoiceName":"example_name","issueDate":"2025-03-13T05:08:01.550Z","startDate":"2025-02-13T05:08:01.441Z","endDate":"2025-04-13T06:08:01.441Z","suppName":"some_supplier","custName":"some_customer","itemName":"some_item","numItems":10,"itemPrice":77,"payableAmount":770}]}
